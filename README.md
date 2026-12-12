@@ -28,15 +28,6 @@
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/itislala/itislala/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
-  <h3 align="center">👇 My github stats</h3>
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/itislala/itislala/stats-output/stats.svg?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/itislala/itislala/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=true&order=2" height="160" alt="languages graph"  />
-</div>
-
-###
-
 <h3 align="center">⚙️Tech Stack</h3>
 
 ###
