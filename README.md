@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">✨ Who I am: A 21 years old Digital Game Development student.<br>🖥️ What I'm doing: Currently developing personal projects to build my professional portfolio.<br>🕹️ What's my goal: Eager to secure a development internship to apply my skills and learn from the industry's best.</p>
+<p data-importer="text" align="left">📖 About me<br>👋 Who I am: Digital Games graduate (FATEC) with hands-on experience in Data Analysis, AI prompt engineering, Quality Assurance (QA), and workflow automation.<br>💻 What I'm doing: Building data analytics projects with Python, SQL, and Power BI, while wrapping up my 3D historical game thesis in Unity/C#.<br>🎯 What's my goal: Land a Junior Data Analyst or Tech Operations role to turn raw data and complex processes into clear, actionable business solutions.</p>
 
 <div align="left">
   <a href="https://itislala.itch.io/" target="_blank">
