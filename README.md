@@ -8,7 +8,7 @@
 
 ###
 
-<p data-importer="text" align="left">📖 About me<br>👋 Who I am: Digital Games graduate (FATEC) with hands-on experience in Data Analysis, AI prompt engineering, Quality Assurance (QA), and workflow automation.<br>💻 What I'm doing: Building data analytics projects with Python, SQL, and Power BI, while wrapping up my 3D historical game thesis in Unity/C#.<br>🎯 What's my goal: Land a Junior Data Analyst or Tech Operations role to turn raw data and complex processes into clear, actionable business solutions.</p>
+<p data-importer="text" align="left">👋 Who I am: Digital Games graduate (FATEC) with hands-on experience in Data Analysis, AI prompt engineering, Quality Assurance (QA), and workflow automation.<br>💻 What I'm doing: Building data analytics projects with Python, SQL, and Power BI, while wrapping up my 3D historical game thesis in Unity/C#.<br>🎯 What's my goal: Land a Junior Data Analyst or Tech Operations role to turn raw data and complex processes into clear, actionable business solutions.</p>
 
 <div align="left">
   <a href="https://itislala.itch.io/" target="_blank">
@@ -22,10 +22,10 @@
   </a>
 </div>
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itislala/itislala/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itislala/itislala/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/itislala/itislala/output/github-contribution-grid-snake.svg">
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itislala/itislala/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itislala/itislala/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/itislala/itislala/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
   <h3 align="center">👇 My github stats</h3>
@@ -35,7 +35,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=itislala&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=radical&hide_border=true&order=2&custom_title=Most%20used%20languages" height="94" alt="languages graph"  />
 </div>
 
-<h3 align="center">⚙️Languages and tools</h3>
+<h3 align="center">⚙️Tech Stack</h3>
 
 ###
 
@@ -43,32 +43,35 @@
 
 ###
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=cs" height="45" alt="csharp logo"  />
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="45" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="45" alt="typescript logo"  />
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="45" alt="javascript logo"  />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="45" alt="html5 logo"  />
+  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="45" alt="css logo"  />
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
 </div>
 
 ###
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet" height="45" alt="dot-net logo"  />
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=angular" height="45" alt="angularjs logo"  />
+  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="mysql logo"  />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unity" height="45" alt="unity logo"  />
+  <img src="https://skillicons.dev/icons?i=blender" height="40" alt="blender logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=godot" height="45" alt="godot logo"  />
+  <img src="https://skillicons.dev/icons?i=godot" height="40" alt="godot logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=unity" height="40" alt="unity logo"  />
 </div>
+
 
 ###
